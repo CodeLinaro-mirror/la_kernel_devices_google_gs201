@@ -62,6 +62,7 @@ CONFIG_KEYBOARD_S2MPG12=m
 # private/google-modules/soc/gs/drivers/iommu/Kconfig
 CONFIG_SAMSUNG_IOMMU=m
 CONFIG_EXYNOS_PCIE_IOMMU=m
+CONFIG_IOVAD_BEST_FIT_ALGO=m
 
 # private/google-modules/soc/gs/drivers/media/platform/Kconfig
 CONFIG_VIDEO_EXYNOS_MFC=m
@@ -101,6 +102,9 @@ CONFIG_PINCTRL_SLG51002=m
 
 # private/google-modules/soc/gs/drivers/power/Kconfig
 CONFIG_DEBUG_REBOOT=m
+
+# private/google-modules/soc/gs/drivers/pwm/Kconfig
+CONFIG_PWM_EXYNOS=m
 
 # private/google-modules/soc/gs/drivers/regulator/Kconfig
 CONFIG_REGULATOR_S2MPG12=m
@@ -192,6 +196,7 @@ CONFIG_SERIAL_EXYNOS=m
 
 # private/google-modules/soc/gs/drivers/ufs/Kconfig
 CONFIG_SCSI_UFS_EXYNOS_GS=m
+CONFIG_SCSI_UFS_CRYPTO_SW_KEYS_MODE=y
 CONFIG_SCSI_UFS_PIXEL_FIPS140=m
 
 # private/google-modules/soc/gs/drivers/usb/Kconfig
